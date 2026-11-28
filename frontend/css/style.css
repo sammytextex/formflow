@@ -35,16 +35,21 @@ h1 {
     margin-bottom: 10px;
 }
 /* Form validation messages */
+
+/* Form validation messages */
 #formMessage {
-    #formMessage.success-message {
-    color: green;
-}
     color: red;
     font-size: 16px;
     margin-top: 10px;
     margin-bottom: 15px;
     text-align: left;
 }
+
+/* Successful submission message */
+#formMessage.success-message {
+    color: green;
+}
+
 
 p {
     text-align: center;
